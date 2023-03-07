@@ -4,13 +4,14 @@
 
 <p align="center"> 
 <a>
-`<picture>`
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/banner_light.png">
   <img alt="NEARLab" src="images/banner_dark.png"> 
 </picture>
 </a> </p>
 
 ## The *daVinci* for teleoperation
+*This guide is made and maintained by [Alberto Rota](https://nearlab.polimi.it/medical/alberto-rota/). Contributes, issues and corrections are welcome at [Alberto's email](mailto:alberto1.rota@polimi.it).*
 
 ### STEP 1 - Power the robot
 On the back of the Controller Cart, turn on the main power switch [1] and the endoscope power switch [2], as indicated in the figure

@@ -11,5 +11,5 @@
   - [STEP 6 - Set the instrument type](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Teleoperation#step-6---set-the-instrument-type)
   - [STEP 7 - Set the SUJ values](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Teleoperation#step-7---set-the-suj-values)
   - [STEP 8 - Start the Teleoperation](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Teleoperation#step-8---start-the-teleoperation)
-- [The *daVinci virtual simulator](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator)
+- [The *daVinci* virtual simulator](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator)
 - [Available demos](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/../Demos)
