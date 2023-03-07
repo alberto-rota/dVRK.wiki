@@ -10,21 +10,6 @@
 *This guide is made and maintained by [Alberto Rota](https://nearlab.polimi.it/medical/alberto-rota/). Contributes, issues and corrections are welcome at [Alberto's email](mailto:alberto1.rota@polimi.it).*
 ***
 
-**TABLE OF CONTENTS**
-- [Lab configuration and nomenclature network connectivity](#lab-configuration-and-nomenclature-network-connectivity)
-- [Requirements](#requirements)
-- [ROS network startup](#ros-network-startup)
-- [The *daVinci* for teleoperation](#the-davinci-for-teleoperation)
-  - [STEP 1 - Power the robot](#step-1---power-the-robot)
-  - [STEP 2 - Turn on the HRSVs](#step-2---turn-on-the-hrsvs)
-  - [STEP 3 - Turn on the endoscope lighting system](#step-3---turn-on-the-endoscope-lighting-system)
-  - [STEP 4 - Start the ROS framework](#step-4---start-the-ros-framework)
-  - [STEP 5 - Start the dVRK control panel](#step-5---start-the-dvrk-control-panel)
-  - [STEP 6 - Set the instrument type](#step-6---set-the-instrument-type)
-  - [STEP 7 - Set the SUJ values](#step-7---set-the-suj-values)
-  - [STEP 8 - Start the Teleoperation](#step-8---start-the-teleoperation)
-- [Available demos](#available-demos)
-
 ## Lab configuration and nomenclature network connectivity 
 The *daVinci* room of NEARLab-Medical Robotics is equipped with the following devices:
 - 1 Patient Cart equipped with 2 functional PSMs (PSM1 and PSM2), 1 non functional PSM (PSM3), and 1 functional ECM
