@@ -1,1 +1,1 @@
-Footer
+<!--  Copyright (C) 2023 Alberto Rota  --!>
