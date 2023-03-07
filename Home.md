@@ -1,6 +1,4 @@
-<!--  
-  Copyright (C) 2023 Alberto Rota  
-<!-- --> 
+<!--  Copyright (C) 2023 Alberto Rota  -->
 
 <p align="center"> 
 <a>
@@ -10,11 +8,51 @@
 </picture>
 </a> </p>
 
+
 # A comprehensive guide for the *daVinci* robot at NEARLab-Medical Robotics
-*This guide is made and maintained by [Alberto Rota](https://nearlab.polimi.it/medical/alberto-rota/). Contributes, issues and corrections are welcome at [Alberto's email](mailto:alberto1.rota@polimi.it).*
+*This guide was made and is maintained by [Alberto Rota](https://nearlab.polimi.it/medical/alberto-rota/). Contributes, issues and corrections are welcome at [Alberto's email](mailto:alberto1.rota@polimi.it).*
 ***
 
-## Lab configuration and nomenclature network connectivity 
+## Table of Contents
+- [Table of Contents](#table-of-contents)
+- [The *daVinci* robot](#the-davinci-robot)
+  - [The Patient Cart](#the-patient-cart)
+  - [The Surgeon Cart](#the-surgeon-cart)
+- [Lab configuration, nomenclature and network connectivity](#lab-configuration-nomenclature-and-network-connectivity)
+- [Requirements](#requirements)
+- [ROS network startup](#ros-network-startup)
+
+## The *daVinci* robot
+The *daVinci* is the most widely used robot in the healthcare industry for keyhole surgery. It is commercialized by the US-based company [*Intuitive Surgical Inc.*](https://www.intuitive.com/en-us/products-and-services/da-vinci). For research purposes, *Intuitive* collaborated with *Johns Hopkins University* (JHU) to create the **[dVRK](https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki#community) Framework** (**d**a **V**inci **R**esearch **K**it) to make the hardware of the robot accessible to universities and research centers. The *daVinci* robot at NEARLab-MRS embeds such framework.
+
+The robot is composed of:
+- A **Patient Cart**, which equips the actuated arms and is positioned next to the patient 
+- A **Surgeon Cart**, which equips the manipulators and accomodates the surgeon
+- A **Controller Cart** (or Vision Cart), which equips the controllers and the camera system
+
+### The Patient Cart
+
+The Patient Cart mounts 2 actuated robotic arms named **P**atient-**S**ide **M**anipulators (PSMs) and one **E**ndoscope **C**amera **M**anipulator (ECM). Their motion is determined from the pose of the manipulator at the surgeon cart.
+Looking at the robot in a frontal view (as in the figure):
+- The left arm is <span style="color:#21c4a9">**PSM1**</span>: it is controlled by  the left manipulator
+- The right arm is <span style="color:#f1bf2d">**PSM2**</span>: it is controlled by the right manipulator
+- The center arm is the <span style="color:#00a7ff">**ECM**</span>: it is controlled by both manipulators and pressing the CAMERA pedal
+- An additional non-powered arm, <span style="color:#f36060">**PSM3**</span>, is mounted on the robot but at the moment is not actuated
+
+![dvrk patient cart](images/davinci_cart_front.png)
+
+Each arm is mounted on a kinematic mechanism that determines the position and orientation of its base and, therefore of its RCM. This kinematic chain is composed of **S**et-**U**p **J**oints (<span style="color:#00a7ff">**SUJs**</span>) and it is not actuated. It is moved manually before each operation.
+
+**NOTE**: Unless it is absolutely necessary, **DO NOT MOVE THE SET UP JOINTS**. Their calibration is manual and takes a long time!
+
+The SUJs determine the pose of the <span style="color:#f36060">**PSM and ECM**</span> remote center of motion. The actuation occurs only on the joints of the PSM and ECM and never on the SUJs.
+
+![dvrk kinematics](images/davinci_kinematics.png)
+
+### The Surgeon Cart
+![dvrk console](images/davinci_console.png)
+
+## Lab configuration, nomenclature and network connectivity 
 The *daVinci* room of NEARLab-Medical Robotics is equipped with the following devices:
 - 1 Patient Cart equipped with 2 functional PSMs (PSM1 and PSM2), 1 non functional PSM (PSM3), and 1 functional ECM
 - 1 Surgeon Cart equipped with 2 functional MTMs (MTMR and MTML), and one HRSV pair
@@ -74,7 +112,3 @@ If you are not connected to the network, you will see an error message like `ERR
   ```
   export ROS_IP=<your IP> 
   ```
-
-
-## Available demos
-... to be added
