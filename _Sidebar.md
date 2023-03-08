@@ -1,4 +1,5 @@
 ### Table of Contents
+- [Home](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/)
 - [Lab configuration and nomenclature network connectivity](#lab-configuration-and-nomenclature-network-connectivity)
 - [Requirements](#requirements)
 - [ROS network startup](#ros-network-startup)
