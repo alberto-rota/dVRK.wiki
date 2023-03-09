@@ -50,6 +50,11 @@ The SUJs determine the pose of the <span style="color:#f36060">**PSM and ECM**</
 ![dvrk kinematics](images/davinci_kinematics.png)
 
 ### The Surgeon Cart
+When teleoperating, the surgeon is seated at the Surgeon Cart, which is equipped with 2 **M**aster-**T**ool **M**anipulators (MTMs) and a **H**igh-**R**esolution **S**tereo **V**iewer (HRSV) composed of two oculars. The motion of each MTM is converted to kinematic commands for the PSMs. The ECM motion can also be controlled by moving the two MTMs simultaneously while pressing the CAMERA pedal.
+The left and right feeds from the stereo endoscope camera are sent separately to the right and left HRSV oculars: this feature allows the surgeon to view the surgical field in 3D.
+
+The CLUTCH pedals is pressed to reposition the MTMs. When it is held down, the motion of the MTMs will be free but the PSMs will not move. This is useful to reposition the MTMs in case of collision with the patient or the environment or when the edge of the range of motion is reached.
+
 ![dvrk console](images/davinci_console.png)
 
 ## Lab configuration, nomenclature and network connectivity 

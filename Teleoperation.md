@@ -16,7 +16,6 @@
 
 ## Table of Contents
 - [Table of Contents](#table-of-contents)
-- [Teleoperation Basics](#teleoperation-basics)
 - [STEP 1 - Power on the robot](#step-1---power-on-the-robot)
 - [STEP 2 - Turn on the HRSVs](#step-2---turn-on-the-hrsvs)
 - [STEP 3 - Turn on the endoscope lighting system](#step-3---turn-on-the-endoscope-lighting-system)
@@ -26,7 +25,6 @@
 - [STEP 7 - Set the SUJ values](#step-7---set-the-suj-values)
 - [STEP 8 - Start the Teleoperation](#step-8---start-the-teleoperation)
 
-## Teleoperation Basics
 
 ## STEP 1 - Power on the robot
 On the back of the Controller Cart, turn on the main power switch [1] and the endoscope power switch [2], as indicated in the figure
