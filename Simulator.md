@@ -20,7 +20,12 @@
 - [Virtual Simulator Basics](#virtual-simulator-basics)
 - [Requirements](#requirements)
 - [Installation](#installation)
-- [STEP 0 - Start the ROS network](#step-0---start-the-ros-network)
+- [STEP 1 - Power on the robot](#step-1---power-on-the-robot)
+- [STEP 2 - Turn on the HRSVs](#step-2---turn-on-the-hrsvs)
+- [STEP 4 - Start the ROS network](#step-4---start-the-ros-network)
+- [STEP 5 - Launch the dVRK simulator console](#step-5---launch-the-dvrk-simulator-console)
+- [STEP 6 - Launch the ROSBridge Server](#step-6---launch-the-rosbridge-server)
+- [STEP 7 - Launch the Unity simulator](#step-7---launch-the-unity-simulator)
 
 
 
@@ -70,10 +75,106 @@ Unity cannot read ROS messages by himself. In order to communicate with ROS, we 
 🌐 [Download link](http://wiki.ros.org/rosbridge_suite/Tutorials/RunningRosbridge)
 ***
 
-## Installation
-[Download the latest stable release](https://github.com/alberto-rota/STEVE/archive/refs/tags/v.1.1.zip) from the release page. Unzip the file and move the folder to your desired location.
+**Blender**
 
-Then, open Unity Hub and click on "Open" in the top right corner. Select the folder you just unzipped and click "Select Folder". The project should now appear in the "Projects" tab of Unity Hub. If it does not open automatically (check if you see a progress bar or an idling icon) double-click on it to open the project.
+3D objects are rendered through the Blender engine. Install the newest version to properly display the 3D objects.
+
+🌐 [Download link](https://www.blender.org/download/)
+
+***
+## Installation
+[Download the latest stable release](https://github.com/alberto-rota/STEVE/releases/download/v.1.2/v.1.2.unitypackage) from the release page as a `.unitypackage` file.
+
+Then, open Unity and create a new project in the folder of your choice. When the project is open, go to `Assets > Import Package > Custom Package` and select the `.unitypackage` file you just downloaded. Keep all the files selected and click `Import`. 
+
+It could take a while to import all the files. When the process is finished, you should see the model of the *daVinci* robot and a template surgical scene. Double-click on ROBOT in the hierarchy panel to see the virtual robot.
  
 ***
-## STEP 0 - Start the ROS network
+If you see no error messages in the Unity console and the robot is displayed correctly, you are ready to start the simulator.
+
+## STEP 1 - Power on the robot
+On the back of the Controller Cart, turn on the main power switch [1] and the endoscope power switch [2], as indicated in the figure
+
+![Power on buttons](images/power_buttons.jpg) 
+
+## STEP 2 - Turn on the HRSVs
+At the surgical console, no video should be displayed inside the binocular. To turn on these displays reach under the cart (see photo) and press the button on the piece of circuitry highlighted in orange in the pic. The button is not immediately reachable, but it's easy to find by touching the component. 
+
+![HRSC power on](images/hrsv_buttons.jpg)
+
+Once the button is pressed, an LED should turn on.
+The LED light is:
+- **OFF** if the display is turned off
+- **ORANGE** if the display is turned on but it's not connected to any video source
+- **GREEN** if the display is turned on and connected to a video source
+  
+If it's green, check that something is visible inside the HRSV ocular.
+
+Repeat the procedure for the other button (there is one on the left and one on the right).
+
+Each of the two HRSVs acts as a separate HDMI monitor and it will display as so into the display manager of your OS.
+
+## STEP 4 - Start the ROS network
+On the ``GRU`` computer, open a terminal and (outside of the `(base)` conda virtual environment) start the ROSMASTER with 
+```
+roscore
+```
+
+## STEP 5 - Launch the dVRK simulator console
+On the ``dVRK`` computer, open a terminal and launch the simulator console with
+```
+dvrk_simulator
+```
+This command sources the ROS environment, closes the safety relays for the QLA boards on the controller and opens the GUI control panel. In order to open the control panel, the previous two commands must be executed successfully. 
+
+The command outputs three yellow message, one for each function, and an <span style="color:green">**OK**</span> confirmation or an <span style="color:red"> **ERROR**</span> message. 
+
+Most often, at startup, the QLA relay closing procedure will fail due to communication mismatches. In this case, you will see
+
+
+<span style="color:orange"> > Sourcing devel/setup.bash >> </span> <span style="color:green">**OK** </span> <br>
+<span style="color:orange"> > Closing Safety relays >> </span> <span style="color:red"> **ERROR** </span>
+<br>
+<span style="color:red"> Check that the FireWire cable is connected to the dvrk PC. If t s, un-plug it and plug it</span> 
+In that case, **UNPLUG AND RE-PLUG THE FIREWIRE CABLE IN THE UNUSED PORT ON THE BACK OF THE ``dVRK`` COMPUTER**. 
+
+![change firewire cable](images/firewire_cable.jpg)
+
+Please note that this MAY NOT WORK AT FIRST TRY. It is suggested to:
+1. Unplug the FireWire cable
+2. Pluge the FireWire cable in the adjacent port (the one where the cable was not plugged in)
+3. Test the `dvrk_teleoperation` command
+4. If you still get an error, unplug the FireWire cable and plug it in the original port
+5. Test the `dvrk_teleoperation` command again
+6. If you still get an error, repeat the procedure from step 1
+7. If after many tries you don't receive an <span style="color:green">**OK**</span> message, check that all the previous STEPs have been executed correctly.
+
+
+If the command is executed successfully, the following prompt will appear:
+
+<span style="color:orange"> > Sourcing devel/setup.bash >>  </span> 
+<span style="color:green"> **OK** </span> <br>
+<span style="color:orange"> > Closing Safety relays >>  </span> 
+<span style="color:green"> **OK** </span> <br>
+<span style="color:orange"> > Launching dVRK GUI >>  </span> 
+<span style="color:green"> **CHECK OUTPUT** </span>
+
+## STEP 6 - Launch the ROSBridge Server
+Unity cannot natively read ROS messages. In order to communicate with ROS, we need to use a *bridge* that translates ROS messages into a format that Unity can understand, JSON in this case. The *ROSBridge package* makes this conversion possible. 
+
+Open a new terminal on the ``dVRK`` computer and launch the ROSBridge server with
+```
+roslaunch rosbridge_server rosbridge_websocket.launch
+```
+or its alias
+```
+roslaunchserver
+```
+If you see this green confirmation message, the server is running correctly and Unity will read the ROS messages seamlessly:
+
+<span style="color:green"> **ROSBridge server started correctly** </span> <br>
+<span style="color:green"> **>> IP = 192.168.1.2** </span> <br>
+<span style="color:green"> **>> Port = 9090** </span> <br>
+
+## STEP 7 - Launch the Unity simulator
+Open the Unity project and launch one of the scenes. You can also launch one of the scenes directly from the folder.
