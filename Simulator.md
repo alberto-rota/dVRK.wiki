@@ -98,6 +98,8 @@ On the back of the Controller Cart, turn on the main power switch [1] and the en
 ![Power on buttons](images/power_buttons.jpg) 
 
 ## STEP 2 - Turn on the HRSVs
+With the docking station available in the lab, connect your computer to the two HDMI cables (left and right) that input to the HRSV. 
+
 At the surgical console, no video should be displayed inside the binocular. To turn on these displays reach under the cart (see photo) and press the button on the piece of circuitry highlighted in orange in the pic. The button is not immediately reachable, but it's easy to find by touching the component. 
 
 ![HRSC power on](images/hrsv_buttons.jpg)
@@ -159,6 +161,23 @@ If the command is executed successfully, the following prompt will appear:
 <span style="color:orange"> > Launching dVRK GUI >>  </span> 
 <span style="color:green"> **CHECK OUTPUT** </span>
 
+and a control panel similar to the one in the figure will appear after a few seconds.
+
+![dvrk control panel](images/console_ready.png)
+
+With the console open you can start the *daVinci* robot by pressing, in order:
+1. ``Power On`` [1] --> Then wait for the all the red labels on the console to turn green 
+2. ``Home`` [2] --> The MTMs will move to their home position and orientation (pointing away from you)
+3. ``Start`` [3] --> The MTMs will move to their starting pose (pointing down and inward)
+
+At this point, the robot is ready.
+
+You may find the MTMs rigid and you may see a red error message in the control panel stating:
+
+<span style="color:red"> **Pinching action required** </span>
+
+Just pinch both the left and right grippers of the manipulators and the MTMs will be free to move.
+
 ## STEP 6 - Launch the ROSBridge Server
 Unity cannot natively read ROS messages. In order to communicate with ROS, we need to use a *bridge* that translates ROS messages into a format that Unity can understand, JSON in this case. The *ROSBridge package* makes this conversion possible. 
 
@@ -176,5 +195,14 @@ If you see this green confirmation message, the server is running correctly and 
 <span style="color:green"> **>> IP = 192.168.1.2** </span> <br>
 <span style="color:green"> **>> Port = 9090** </span> <br>
 
+
 ## STEP 7 - Launch the Unity simulator
-Open the Unity project and launch one of the scenes. You can also launch one of the scenes directly from the folder.
+Open the Unity project and launch one of the scenes. You can also launch one of the scenes directly from the *Assets* folder by double-clicking the `.unityscene` file.
+
+With the Unity window open, you must specify the IP address of the computer where the ROSBridge server is running, `dVRK`, so select the ROBOT object from the Hierarchy on the left, find the `ROSBRIDGE_SERVER_URI` component in the Property Inspector (usually on the right side of the Unity window) and set **192.168.1.2** in the "IP" field. (This field should be set by default and this passage may not be required)
+
+The HRSV monitors sho
+
+![hrsv monitor config](images/hrsv_monitor_config.png)
+
+**WORK IN PROGRESS**
