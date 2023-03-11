@@ -53,6 +53,14 @@ The simulator requires the connection to the dVRK ROS network. At NearLab, this 
 
 🌐 [Amazon link](hhttps://www.amazon.it/s?k=ethernet+usb+c&sprefix=ethern%2Caps%2C183&ref=nb_sb_ss_ts-doa-p_3_6)
 
+**Blender**
+
+3D objects are rendered through the Blender engine. Install the newest version to properly display the 3D objects.
+
+🌐 [Download link](https://www.blender.org/download/)
+
+***
+
 ***
 If you plan on working only on Unity and not on the ROS side of the project, you can skip the rest of the "Requirements" section
 ***
@@ -75,13 +83,7 @@ Unity cannot read ROS messages by himself. In order to communicate with ROS, we 
 🌐 [Download link](http://wiki.ros.org/rosbridge_suite/Tutorials/RunningRosbridge)
 ***
 
-**Blender**
 
-3D objects are rendered through the Blender engine. Install the newest version to properly display the 3D objects.
-
-🌐 [Download link](https://www.blender.org/download/)
-
-***
 ## Installation
 [Download the latest stable release](https://github.com/alberto-rota/STEVE/releases/download/v.1.2/v.1.2.unitypackage) from the release page as a `.unitypackage` file.
 
@@ -99,6 +101,13 @@ On the back of the Controller Cart, turn on the main power switch [1] and the en
 
 ## STEP 2 - Turn on the HRSVs
 With the docking station available in the lab, connect your computer to the two HDMI cables (left and right) that input to the HRSV. 
+
+In the display settings of your computer, make sure that both monitors are connected and check in which position they have been placed. 
+
+![hrsv monitor config](images/hrsv_monitor_config.png)
+
+**TROUBLESHOOTING:** If, in the HRSV ocular, the message `INPUT NOT SUPPORTED` or `FREQUECNY NOT SUPPORTED` is displayed, check that the HDMI cables are properly connected to their adapter and to the docking station, and that the output resolution is set to **1920x1080** and the frequency to **60Hz**.
+
 
 At the surgical console, no video should be displayed inside the binocular. To turn on these displays reach under the cart (see photo) and press the button on the piece of circuitry highlighted in orange in the pic. The button is not immediately reachable, but it's easy to find by touching the component. 
 
@@ -200,9 +209,5 @@ If you see this green confirmation message, the server is running correctly and 
 Open the Unity project and launch one of the scenes. You can also launch one of the scenes directly from the *Assets* folder by double-clicking the `.unityscene` file.
 
 With the Unity window open, you must specify the IP address of the computer where the ROSBridge server is running, `dVRK`, so select the ROBOT object from the Hierarchy on the left, find the `ROSBRIDGE_SERVER_URI` component in the Property Inspector (usually on the right side of the Unity window) and set **192.168.1.2** in the "IP" field. (This field should be set by default and this passage may not be required)
-
-The HRSV monitors sho
-
-![hrsv monitor config](images/hrsv_monitor_config.png)
 
 **WORK IN PROGRESS**
