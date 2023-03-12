@@ -100,14 +100,6 @@ On the back of the Controller Cart, turn on the main power switch [1] and the en
 ![Power on buttons](images/power_buttons.jpg) 
 
 ## STEP 2 - Turn on the HRSVs
-With the docking station available in the lab, connect your computer to the two HDMI cables (left and right) that input to the HRSV. 
-
-In the display settings of your computer, make sure that both monitors are connected and check in which position they have been placed. 
-
-![hrsv monitor config](images/hrsv_monitor_config.png)
-
-**TROUBLESHOOTING:** If, in the HRSV ocular, the message `INPUT NOT SUPPORTED` or `FREQUECNY NOT SUPPORTED` is displayed, check that the HDMI cables are properly connected to their adapter and to the docking station, and that the output resolution is set to **1920x1080** and the frequency to **60Hz**.
-
 
 At the surgical console, no video should be displayed inside the binocular. To turn on these displays reach under the cart (see photo) and press the button on the piece of circuitry highlighted in orange in the pic. The button is not immediately reachable, but it's easy to find by touching the component. 
 
@@ -118,12 +110,19 @@ The LED light is:
 - **OFF** if the display is turned off
 - **ORANGE** if the display is turned on but it's not connected to any video source
 - **GREEN** if the display is turned on and connected to a video source
-  
-If it's green, check that something is visible inside the HRSV ocular.
-
-Repeat the procedure for the other button (there is one on the left and one on the right).
 
 Each of the two HRSVs acts as a separate HDMI monitor and it will display as so into the display manager of your OS.
+
+With the docking station available in the lab, connect your computer to the two HDMI cables (left and right) that input to the HRSV. 
+
+In the display settings of your computer, make sure that both monitors are connected and check in which position they have been placed. An example may be the following:
+
+![hrsv monitor config](images/hrsv_monitor_config2.png)
+
+**TROUBLESHOOTING:** If, in the HRSV ocular, the message `INPUT NOT SUPPORTED` or `FREQUENCY NOT SUPPORTED` is displayed, check that the HDMI cables are properly connected to their adapter and to the docking station, and that the output resolution is set to **1920x1080** and the frequency to **60Hz**.
+  
+Check that the LED below the console is green and that you can see your monitor (or your desktop wallpaper) in the oculars
+
 
 ## STEP 4 - Start the ROS network
 On the ``GRU`` computer, open a terminal and (outside of the `(base)` conda virtual environment) start the ROSMASTER with 
