@@ -22,9 +22,8 @@
 - [STEP 2 - Turn on the HRSVs](#step-2---turn-on-the-hrsvs)
 - [STEP 4 - Start the ROS network](#step-4---start-the-ros-network)
 - [STEP 5 - Launch the dVRK simulator console](#step-5---launch-the-dvrk-simulator-console)
-- [STEP 6 - Launch the ROSBridge Server](#step-6---launch-the-rosbridge-server)
+- [STEP 6 - Launch the ROSBridge Server and the STEVE-ROSPacakge](#step-6---launch-the-rosbridge-server-and-the-steve-rospacakge)
 - [STEP 7 - Launch Unity](#step-7---launch-unity)
-- [STEP 8 - Launch the ROS package](#step-8---launch-the-ros-package)
 - [STEP 9 - Launch the simulator](#step-9---launch-the-simulator)
 - [Commands and the User Interface](#commands-and-the-user-interface)
 
@@ -193,7 +192,7 @@ You may find the MTMs rigid and you may see a red error message in the control p
 
 Just pinch both the left and right grippers of the manipulators and the MTMs will be free to move.
 
-## STEP 6 - Launch the ROSBridge Server
+## STEP 6 - Launch the ROSBridge Server and the STEVE-ROSPacakge
 Unity cannot natively read ROS messages. In order to communicate with ROS, we need to use a *bridge* that translates ROS messages into a format that Unity can understand, JSON in this case. The *ROSBridge package* makes this conversion possible. 
 
 Open a new terminal on the ``dVRK`` computer and launch the ROSBridge server with
@@ -210,6 +209,19 @@ If you see this green confirmation message, the server is running correctly and 
 <span style="color:green"> **>> IP = 192.168.1.2** </span> <br>
 <span style="color:green"> **>> Port = 9090** </span> <br>
 
+To lauch the ROSPackage built for STEVE, open a new terminal on the ``dVRK`` computer and launch the ROSPackage with
+```
+roslaunch dvrk steve.launch
+```
+After a couple of seconds, you should see the confirmation prompt:
+
+<span style="color:#cccccc"> > Gravity compensation is ACTIVE on Right-MTM </span> <br>
+<span style="color:#cccccc"> > Gravity compensation is ACTIVE on Left-MTM </span> <br>
+<span style="color:#cccccc"> > Teleoperation scale initialized to 0.5 </span> <br>
+<span style="color:#d78700"> > Left-MTM RF set to BASE </span> <br>
+<span style="color:#d78700"> > Right-MTM RF set to BASE </span> <br>
+<span style="color:#00d25d"> > Wrench Safety buffer initialized </span> <br>
+<span style="color:#00d25d"> > Joint Velocity Safety Virtual Relay Initialized </span> <br>
 
 ## STEP 7 - Launch Unity
 Open the Unity project and launch one of the scenes. You can also launch one of the scenes directly from the *Assets* folder by double-clicking the `.unityscene` file. If you open `Playground.unityscene` you will see the following window:
@@ -233,9 +245,6 @@ Now, drag the `Game` tabs out of the edges of your main monitor and place them o
 ![assign cameras](images/display_assigned.png)
 
 If the Displays are assigned correctly, the resolution is Full HD and the `Game` windows are both maximizes, you should be able to see the Virtual Unity scene in 3D.
-
-## STEP 8 - Launch the ROS package
-**THIS STEP IS REQUIRED ONLY IF YOU ARE USING HAPTIC ASSISTANCE**
 
 ## STEP 9 - Launch the simulator
 At this point, you can start using the simulator. Press the Unity `Play` button [6] to start the simulation. If you are correctly connected to the ROSBridge server, you should see the following message in the Unity console:
