@@ -38,9 +38,7 @@ At the surgical console, no video should be displayed inside the binocular. To t
 
 Once the button is pressed, an LED should turn on.
 The LED light is:
-- **OFF** if the display is turned off
-- **ORANGE** if the display is turned on but it's not connected to any video source
-- **GREEN** if the display is turned on and connected to a video source
+
   
 If it's green, check that something is visible inside the HRSV ocular.
 

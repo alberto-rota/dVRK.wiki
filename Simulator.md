@@ -107,13 +107,19 @@ At the surgical console, no video should be displayed inside the binocular. To t
 
 Once the button is pressed, an LED should turn on.
 The LED light is:
-- **OFF** if the display is turned off
-- **ORANGE** if the display is turned on but it's not connected to any video source
-- **GREEN** if the display is turned on and connected to a video source
+- <span style="color:gray">**OFF**</span> if the display is turned off
+- <span style="color:orange">**ORANGE**</span> if the display is turned on but it's not connected to any video source
+- <span style="color:green">**GREEN**</span> if the display is turned on and connected to a video source
 
 Each of the two HRSVs acts as a separate HDMI monitor and it will display as so into the display manager of your OS.
 
-With the docking station available in the lab, connect your computer to the two HDMI cables (left and right) that input to the HRSV. 
+With the docking station available in the lab, connect your computer to the two HDMI cables (left and right) that input to the HRSV. The docking station should input the two HDMI signals, the Ethernet cable and the USB-C power cable, outputting a single USB-C cable to your computer.
+
+**NOTE:** Although no problems has risen up till now, connect the power cable to the docking station and not to your PC. The docking station will share the power with your computer through the USB-C cable.
+
+Your configuration should look like this:
+
+![docking station connection](images/docking_station_connection.png)
 
 In the display settings of your computer, make sure that both monitors are connected and check in which position they have been placed. An example may be the following:
 
@@ -209,4 +215,16 @@ Open the Unity project and launch one of the scenes. You can also launch one of 
 
 With the Unity window open, you must specify the IP address of the computer where the ROSBridge server is running, `dVRK`, so select the ROBOT object from the Hierarchy on the left, find the `ROSBRIDGE_SERVER_URI` component in the Property Inspector (usually on the right side of the Unity window) and set **192.168.1.2** in the "IP" field. (This field should be set by default and this passage may not be required)
 
-**WORK IN PROGRESS**
+If they are not visible already, open two additional `Game` tabs. You can do this (two times to open two Game windows) by:
+1. Right-clicking on the `Game` tab on the top of the Unity window 
+2. `Add Tab`
+3. `Game` 
+
+Close to the tab top-left corner, set the resolution to `Full HD (1920x1080)`. Now, assign each of the two Game tabs to receive the feed from one of the two virtual cameras. On the top-left corner:
+
+- Assign `Display 1` to the `Game` tab that will go on the **RIGHT** HRSV ocular
+- Assign `Display 2` to the `Game` tab that will go on the **LEFT** HRSV ocular
+
+![assign cameras](images/display_assigned.png)
+
+If the Displays are assigned correctly, the resolution is Full HD for both and both the 
