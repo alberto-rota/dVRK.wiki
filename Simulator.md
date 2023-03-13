@@ -1,6 +1,4 @@
-<!--  Copyright (C) 2023 Alberto Rota  --><!--  
-  Copyright (C) 2023 Alberto Rota  
-<!-- --> 
+<!--  Copyright (C) 2023 Alberto Rota  -->
 
 <p align="center"> 
 <a>
@@ -11,7 +9,7 @@
 </a> </p>
 
 
-# *daVinci* Virtual Simulator 
+# STEVE: Our *daVinci* Virtual Simulator 
 *This guide was made and is maintained by [Alberto Rota](https://nearlab.polimi.it/medical/alberto-rota/). Contributes, issues and corrections are welcome at [Alberto's email](mailto:alberto1.rota@polimi.it).*
 ***
 
@@ -25,7 +23,10 @@
 - [STEP 4 - Start the ROS network](#step-4---start-the-ros-network)
 - [STEP 5 - Launch the dVRK simulator console](#step-5---launch-the-dvrk-simulator-console)
 - [STEP 6 - Launch the ROSBridge Server](#step-6---launch-the-rosbridge-server)
-- [STEP 7 - Launch the Unity simulator](#step-7---launch-the-unity-simulator)
+- [STEP 7 - Launch Unity](#step-7---launch-unity)
+- [STEP 8 - Launch the ROS package](#step-8---launch-the-ros-package)
+- [STEP 9 - Launch the simulator](#step-9---launch-the-simulator)
+- [Commands and the User Interface](#commands-and-the-user-interface)
 
 
 
@@ -210,21 +211,72 @@ If you see this green confirmation message, the server is running correctly and 
 <span style="color:green"> **>> Port = 9090** </span> <br>
 
 
-## STEP 7 - Launch the Unity simulator
-Open the Unity project and launch one of the scenes. You can also launch one of the scenes directly from the *Assets* folder by double-clicking the `.unityscene` file.
+## STEP 7 - Launch Unity
+Open the Unity project and launch one of the scenes. You can also launch one of the scenes directly from the *Assets* folder by double-clicking the `.unityscene` file. If you open `Playground.unityscene` you will see the following window:
 
-With the Unity window open, you must specify the IP address of the computer where the ROSBridge server is running, `dVRK`, so select the ROBOT object from the Hierarchy on the left, find the `ROSBRIDGE_SERVER_URI` component in the Property Inspector (usually on the right side of the Unity window) and set **192.168.1.2** in the "IP" field. (This field should be set by default and this passage may not be required)
+![Unity Open](images/unity_window.png)
+
+With the Unity window open, you must specify the IP address of the computer where the ROSBridge server is running, `dVRK`, so select the ROBOT [1] object from the Hierarchy on the left, find the `ROSBRIDGE_SERVER_URI` [2] component in the Property Inspector (usually on the right side of the Unity window) and set **192.168.1.2** in the "IP" field. (This field should be set by default and this passage may not be required)
 
 If they are not visible already, open two additional `Game` tabs. You can do this (two times to open two Game windows) by:
-1. Right-clicking on the `Game` tab on the top of the Unity window 
+1. Right-clicking on the `Game` tab on the top of the Unity window [3]
 2. `Add Tab`
 3. `Game` 
 
-Close to the tab top-left corner, set the resolution to `Full HD (1920x1080)`. Now, assign each of the two Game tabs to receive the feed from one of the two virtual cameras. On the top-left corner:
+Close to the tab top-left corner, set the resolution to `Full HD (1920x1080)` [4]. Now, assign each of the two Game tabs to receive the feed from one of the two virtual cameras. On the top-left corner [5]:
 
-- Assign `Display 1` to the `Game` tab that will go on the **RIGHT** HRSV ocular
-- Assign `Display 2` to the `Game` tab that will go on the **LEFT** HRSV ocular
+- Assign `Display 1` to the `Game` tab that will go on the <span style="color:#f1bf2d">**RIGHT**</span> HRSV ocular
+- Assign `Display 2` to the `Game` tab that will go on the <span style="color:#25b7a0">**LEFT**</span> HRSV ocular
+
+Now, drag the `Game` tabs out of the edges of your main monitor and place them on the two HRSV oculars, minding the .
 
 ![assign cameras](images/display_assigned.png)
 
-If the Displays are assigned correctly, the resolution is Full HD for both and both the 
+If the Displays are assigned correctly, the resolution is Full HD and the `Game` windows are both maximizes, you should be able to see the Virtual Unity scene in 3D.
+
+## STEP 8 - Launch the ROS package
+**THIS STEP IS REQUIRED ONLY IF YOU ARE USING HAPTIC ASSISTANCE**
+
+## STEP 9 - Launch the simulator
+At this point, you can start using the simulator. Press the Unity `Play` button [6] to start the simulation. If you are correctly connected to the ROSBridge server, you should see the following message in the Unity console:
+
+`ROBOT: CONNECTED to RosBridge @ ws://192.168.1.2:9090`
+
+**TROUBLESHOOTING:** If the connection fails, you will see the following warning:
+
+<span style="color:#f1bf2d">**ROBOT: FAILED to connect to RosBridge  @ ws://192.168.1.2:9090**</span>
+
+If that is the case, check that you followed the previous steps. Usually::
+- The ROSBridge server is not running (check the terminal where you launched the server and make sure that the confirmation message is displayed)
+- The IP address and/or the port of the ROSBridge server is not correct (check that the IP address in the Unity Property Inspector is correct, the port is 9090 by default)
+- The ROSMaster is not running on `GRU`
+- Your computer is not communicating for some reasons. In a terminal, try the command `ping 192.168.1.2` and check that the terminal outputs `64 bytes from 192.168.1.2: icmp_seq=1 ttl=XXX time=XXX ms` at least once
+- The Ethernet cable is not inserted properly
+
+You should be now ready to move the MTMs, and the PSMs will move in the virtual environment accordingly.
+
+## Commands and the User Interface
+Here is a list of the commands:
+
+| Command | Keyboard | Surgeon Console |
+| --- | --- | --- |
+| Select surgical scene | `Numbers 0-8` | `+` pedal |
+| Reset current scene | `Numbers 0-8` | `-` pedal |
+| Toggle Haptic Assitance | `V` | `Bicoag` pedal |
+| Start to log data | `L` | `Coag` pedal |
+| Emergency remove Haptic Assistance | `O` |  |
+| Hide/Show debug panel | `D` |  |
+
+The surgical scenes have a code number, to be selected from the keyboard:
+
+| Scene | Numerical Code |
+| --- | --- | 
+| Playground | `0` |
+| Path / Training1 | `1` |
+| Rings / Training2 | `2` |
+| Pillars / Training3 | `3` |
+| Exchange / Training4 | `4` |
+| Thymectomy | `5` |
+| Nephrectomy | `6` |
+| Liver Resection | `7` |
+| Suturing | `8` |
