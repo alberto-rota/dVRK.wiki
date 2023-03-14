@@ -8,7 +8,6 @@
 </picture>
 </a> </p>
 
-
 # A comprehensive guide for the *daVinci* robot at NEARLab-Medical Robotics
 *This guide was made and is maintained by [Alberto Rota](https://nearlab.polimi.it/medical/alberto-rota/). Contributes, issues and corrections are welcome at [Alberto's email](mailto:alberto1.rota@polimi.it).*
 ***
@@ -36,7 +35,7 @@ The robot is composed of:
 
 The Patient Cart mounts 2 actuated robotic arms named **P**atient-**S**ide **M**anipulators (PSMs) and one **E**ndoscope **C**amera **M**anipulator (ECM). Their motion is determined from the pose of the manipulator at the surgeon cart.
 Looking at the robot in a frontal view (as in the figure):
-- The left arm is <span style="color:#21c4a9">**PSM1**</span>: it is controlled by  the left manipulator
+- The left arm is <span style="color:#21c4a9">**PSM1**</span>: it is controlled by the left manipulator
 - The right arm is <span style="color:#f1bf2d">**PSM2**</span>: it is controlled by the right manipulator
 - The center arm is the <span style="color:#00a7ff">**ECM**</span>: it is controlled by both manipulators and pressing the CAMERA pedal
 - An additional non-powered arm, <span style="color:#f36060">**PSM3**</span>, is mounted on the robot but at the moment is not actuated

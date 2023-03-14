@@ -19,7 +19,9 @@
   - [How many *daVinci* systems are installed in the world? How many in Italy?](#how-many-davinci-systems-are-installed-in-the-world-how-many-in-italy)
 - [Questions  that are related to robotic surgery in general](#questions--that-are-related-to-robotic-surgery-in-general)
   - [Why should someone prefer the *daVinci* instead of a traditional surgery?](#why-should-someone-prefer-the-davinci-instead-of-a-traditional-surgery)
+- [Would you be operated by a robot?](#would-you-be-operated-by-a-robot)
 
+***
 ## Questions Specifically About the *daVinci* Surgical System
 ### How much does the *daVinci* costs?
 The robot itself costs 2 million dollars. Additional costs are the ones of the surgical instruments, which are reusable only around 15 times on average, so they must be bought quite frequently. This robot in particular was gifted to Politecnido di Milano in 2016 as it was being replaced by a newer model
@@ -45,4 +47,7 @@ The main advantages of robotic surgery are, in order of importance:
 3. Better precision and increased stability of intruments manipulation
 4. Articulated/Wristed instruments have more dexterity in appraching spaces that are hard to reach. Standard laparoscopic instruments are rigid and cannot be bent
 5. Better ergonomics for the surgeon
-6. 
+
+## Would you be operated by a robot?
+YES, 100% yes with no hesitation
+
