@@ -1,8 +1,8 @@
 ### Table of Contents
 - [Home](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/)
-- [Lab configuration and nomenclature network connectivity](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Home#lab-configuration-and-nomenclature-network-connectivity)
-- [Requirements](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Home#requirements)
-- [ROS network startup](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Home#ros-network-startup)
+- [Lab configuration and nomenclature network connectivity](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki#lab-configuration-and-nomenclature-network-connectivity)
+- [Requirements](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki#requirements)
+- [ROS network startup](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki#ros-network-startup)
 - [The *daVinci* for teleoperation](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Teleoperation)
   - [STEP 1 - Power the robot](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Teleoperation#step-1---power-the-robot)
   - [STEP 2 - Turn on the HRSVs](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Teleoperation#step-2---turn-on-the-hrsvs)
