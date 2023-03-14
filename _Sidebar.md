@@ -24,3 +24,9 @@
   - [STEP 7 - Launch Unity](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-7---launch-unity)
   - [STEP 9 - Launch the simulator](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#step-9---launch-the-simulator)
   - [Commands and the User Interface](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Simulator#commands-and-the-user-interface)
+
+### Demos, visits and talks
+- [Demos](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Demos)
+- [Slides and Media]()
+- [Current Research Work](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/Research)
+- [Questions Frequently Asked by visitors](https://github.com/NEARLab-MedicalRobotics/dVRK/wiki/FAQs)
