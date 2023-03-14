@@ -209,9 +209,9 @@ If you see this green confirmation message, the server is running correctly and 
 <span style="color:green"> **>> IP = 192.168.1.2** </span> <br>
 <span style="color:green"> **>> Port = 9090** </span> <br>
 
-To lauch the ROSPackage built for STEVE, open a new terminal on the ``dVRK`` computer and launch the ROSPackage with
+To lauch the ROSPackage built for STEVE, open a new terminal on the ``GRU`` computer and launch the ROSPackage with
 ```
-roslaunch dvrk steve.launch
+roslaunch steve steve.launch
 ```
 After a couple of seconds, you should see the confirmation prompt:
 

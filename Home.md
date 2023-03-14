@@ -19,8 +19,10 @@
   - [The Patient Cart](#the-patient-cart)
   - [The Surgeon Cart](#the-surgeon-cart)
 - [Lab configuration, nomenclature and network connectivity](#lab-configuration-nomenclature-and-network-connectivity)
-- [Requirements](#requirements)
-- [ROS network startup](#ros-network-startup)
+  - [Requirements](#requirements)
+  - [ROS network startup](#ros-network-startup)
+- [Teleoperation with the *daVinci*](#teleoperation-with-the-davinci)
+- [STEVE: The VR simulator with haptic guidance](#steve-the-vr-simulator-with-haptic-guidance)
 
 ## The *daVinci* robot
 The *daVinci* is the most widely used robot in the healthcare industry for keyhole surgery. It is commercialized by the US-based company [*Intuitive Surgical Inc.*](https://www.intuitive.com/en-us/products-and-services/da-vinci). For research purposes, *Intuitive* collaborated with *Johns Hopkins University* (JHU) to create the **[dVRK](https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki#community) Framework** (**d**a **V**inci **R**esearch **K**it) to make the hardware of the robot accessible to universities and research centers. The *daVinci* robot at NEARLab-MRS embeds such framework.
@@ -77,7 +79,7 @@ If you connect to the local network via Ethernet, your IP address will be assign
 
 Check your IP address by running `ifconfig` in a terminal (Linux) or `ipconfig` in a command prompt (Windows).  
 
-## Requirements 
+### Requirements 
 
 To send/recieve messages to/from the robot, like joint positions, teleoperation commands, you need to be connected to the local network (wired only for secutiry reasons) via an Ethernet cable. An Ethernet access point is available between ``GRU`` and ``dVRK``; Ethernet cables are available around the room. If your computer does not have an Ethernet port, you can use a USB Ethernet adapter
 
@@ -93,7 +95,7 @@ A ROS framework is the most important layer of communication in the *daVinci* ro
 **ROS Noetic** ➔ 🌐 [Download link](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
 
-## ROS network startup
+### ROS network startup
 The *daVinci* room is equipped with a ROS network that handles the communication between all the computer and the interfaces. 
 To start up the ROS network, run the ROSMASTER node on ``GRU``: open a terminal and run 
 ```
@@ -117,3 +119,10 @@ If you are not connected to the network, you will see an error message like `ERR
   ```
   export ROS_IP=<your IP> 
   ```
+
+## Teleoperation with the *daVinci*
+The guide of using the *daVinci* for teleoperation is at [this page](Teleoperation.md)
+
+## [STEVE](https://github.com/alberto-rota/STEVE): The VR simulator with haptic guidance
+The guide of using STEVE, the *daVinci* VR simulator is at [this page](Simulator.md)
+
