@@ -17,9 +17,10 @@
   - [How much does the *daVinci* costs?](#how-much-does-the-davinci-costs)
   - [Which surgical specialties/procedures is the *daVinci* used for?](#which-surgical-specialtiesprocedures-is-the-davinci-used-for)
   - [How many *daVinci* systems are installed in the world? How many in Italy?](#how-many-davinci-systems-are-installed-in-the-world-how-many-in-italy)
+  - [](#)
 - [Questions  that are related to robotic surgery in general](#questions--that-are-related-to-robotic-surgery-in-general)
   - [Why should someone prefer the *daVinci* instead of a traditional surgery?](#why-should-someone-prefer-the-davinci-instead-of-a-traditional-surgery)
-- [Would you be operated by a robot?](#would-you-be-operated-by-a-robot)
+  - [Would you be operated by a robot?](#would-you-be-operated-by-a-robot)
 
 ***
 ## Questions Specifically About the *daVinci* Surgical System
@@ -38,6 +39,8 @@ In order of frequency of use:
 
 ### How many *daVinci* systems are installed in the world? How many in Italy?
 As of the end of 2021, over 6730 da Vinci surgical systems have been installed in 69 countries around the world and more than 10 million minimally invasive robotic surgical procedures were performed, including more than 1.5 million surgical procedures in 2021. Italy has 120 installations.
+
+### 
 ***
 ## Questions  that are related to robotic surgery in general
 ### Why should someone prefer the *daVinci* instead of a traditional surgery?
@@ -48,6 +51,6 @@ The main advantages of robotic surgery are, in order of importance:
 4. Articulated/Wristed instruments have more dexterity in appraching spaces that are hard to reach. Standard laparoscopic instruments are rigid and cannot be bent
 5. Better ergonomics for the surgeon
 
-## Would you be operated by a robot?
+### Would you be operated by a robot?
 YES, 100% yes with no hesitation
 
