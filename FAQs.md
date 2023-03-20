@@ -37,6 +37,9 @@ In order of frequency of use:
 6. Head and Neck surgery
 7. Cardiac
 
+## Which types of tools are used in each surgical procedures?
+ALE RISPONDI TU
+
 ### How many *daVinci* systems are installed in the world? How many in Italy?
 As of the end of 2021, over 6730 da Vinci surgical systems have been installed in 69 countries around the world and more than 10 million minimally invasive robotic surgical procedures were performed, including more than 1.5 million surgical procedures in 2021. Italy has 120 installations.
 
