@@ -21,8 +21,8 @@
   - [Can you teleroperate the *daVinci* on long distances (example, surgeon in Milan and robot in Rome)?](#can-you-teleroperate-the-davinci-on-long-distances-example-surgeon-in-milan-and-robot-in-rome)
   - [Does an operating room need to be specially designed for the *daVinci*?](#does-an-operating-room-need-to-be-specially-designed-for-the-davinci)
 - [Questions  that are related to robotic surgery in general](#questions--that-are-related-to-robotic-surgery-in-general)
-  - [Why should someone prefer the *daVinci* instead of a traditional surgery?](#why-should-someone-prefer-the-davinci-instead-of-a-traditional-surgery)
   - [Would you be operated by a robot?](#would-you-be-operated-by-a-robot)
+  - [Why should someone prefer the *daVinci* instead of a traditional surgery?](#why-should-someone-prefer-the-davinci-instead-of-a-traditional-surgery)
 
 ***
 ## Questions Specifically About the *daVinci* Surgical System
@@ -44,7 +44,7 @@ In order of frequency of use:
 As of the end of 2021, over 6730 da Vinci surgical systems have been installed in 69 countries around the world and more than 10 million minimally invasive robotic surgical procedures were performed, including more than 1.5 million surgical procedures in 2021. Italy has 120 installations.
 
 ### Which types of tools are used in each surgical procedures?
-In general, all tools are available to use at any moment. However there are tools (like the NEEDLE DRIVERS, mounted on this daVinci in the lab) that are very very common and used in almost every procedure, others that are used more rarely
+In general, all tools are available to use at any moment. The tools are also interchangable intraoperatively. However there are tools (like the NEEDLE DRIVERS, mounted on this *daVinci* in the lab) that are very very common and used in almost every procedure, others that are used more rarely.
 
 ### Can you teleroperate the *daVinci* on long distances (example, surgeon in Milan and robot in Rome)?
 This is possible, especially with the modern connectivity tools like 5G. However, the robot is not designed for this purpose because:
@@ -59,6 +59,10 @@ Usually this is not the case: the *daVinci* and other surgical robots have some 
 
 ***
 ## Questions  that are related to robotic surgery in general
+
+### Would you be operated by a robot?
+YES, 100% yes with no hesitation
+
 ### Why should someone prefer the *daVinci* instead of a traditional surgery?
 The main advantages of robotic surgery are, in order of importance:
 1. Less invasiveness, you only need 2 small scars to access the organs instead of a big one
@@ -66,7 +70,4 @@ The main advantages of robotic surgery are, in order of importance:
 3. Better precision and increased stability of intruments manipulation
 4. Articulated/Wristed instruments have more dexterity in appraching spaces that are hard to reach. Standard laparoscopic instruments are rigid and cannot be bent
 5. Better ergonomics for the surgeon
-
-### Would you be operated by a robot?
-YES, 100% yes with no hesitation
 

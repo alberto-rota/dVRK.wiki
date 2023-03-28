@@ -120,8 +120,8 @@ If you are not connected to the network, you will see an error message like `ERR
   ```
 
 ## Teleoperation with the *daVinci*
-The guide of using the *daVinci* for teleoperation is at [this page](Teleoperation.md)
+The guide of using the *daVinci* for teleoperation is at [this page](wiki/Teleoperation)
 
 ## [STEVE](https://github.com/alberto-rota/STEVE): The VR simulator with haptic guidance
-The guide of using STEVE, the *daVinci* VR simulator is at [this page](Simulator.md)
+The guide of using STEVE, the *daVinci* VR simulator is at [this page](wiki/Simulator)
 
