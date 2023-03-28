@@ -53,13 +53,13 @@ The simulator requires the connection to the dVRK ROS network. At NearLab, this 
 
 🌐 [Amazon link](hhttps://www.amazon.it/s?k=ethernet+usb+c&sprefix=ethern%2Caps%2C183&ref=nb_sb_ss_ts-doa-p_3_6)
 
+***
 **Blender**
 
 3D objects are rendered through the Blender engine. Install the newest version to properly display the 3D objects.
 
 🌐 [Download link](https://www.blender.org/download/)
 
-***
 
 ***
 If you plan on working only on Unity and not on the ROS side of the project, you can skip the rest of the "Requirements" section
