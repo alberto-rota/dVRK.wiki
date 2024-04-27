@@ -209,7 +209,7 @@ If you see this green confirmation message, the server is running correctly and 
 <span style="color:green"> **>> IP = 192.168.1.2** </span> <br>
 <span style="color:green"> **>> Port = 9090** </span> <br>
 
-To lauch the ROSPackage built for STEVE, open a new terminal on the ``GRU`` computer and launch the ROSPackage with
+To launch the ROSPackage built for STEVE, open a new terminal on the ``GRU`` computer and launch the ROSPackage with
 ```
 roslaunch steve steve.launch
 ```
@@ -223,6 +223,16 @@ After a couple of seconds, you should see the confirmation prompt:
 <span style="color:#00d25d"> > Wrench Safety buffer initialized </span> <br>
 <span style="color:#00d25d"> > Joint Velocity Safety Virtual Relay Initialized </span> <br>
 
+**NOTE:** This rospackage does not rescales joint coordinates, and therefore will require the ROBOT object in the Unity Scene to be at scale [1,1,1]. If you have a rescaled object, you should launch an additional node with
+```
+rosrun steve rescale_insertion.py _scale:=SCALE
+```
+changing `SCALE` with the scale factor of your ROBOT object. This will rescale only the insertion joint in the Unity scene to the correct size.
+If you also launched this node, the topic that you should read from are 
+```
+/dvrk/PSM1/state_joint_current_rescaled
+/dvrk/PSM2/state_joint_current_rescaled
+```
 ## STEP 7 - Launch Unity
 Open the Unity project and launch one of the scenes. You can also launch one of the scenes directly from the *Assets* folder by double-clicking the `.unityscene` file. If you open `Playground.unityscene` you will see the following window:
 
