@@ -19,7 +19,7 @@
   - [STEP 6 - Set the instrument type](Teleoperation#step-6---set-the-instrument-type)
   - [STEP 7 - Set the SUJ values](Teleoperation#step-7---set-the-suj-values)
   - [STEP 8 - Start the Teleoperation](Teleoperation#step-8---start-the-teleoperation)
-  - 
+  - [NEW CONFIGURATION](Teleoperation#new-configuration)
 - [The *daVinci* virtual simulator](Simulator)
   - [Virtual Simulator Basics](Simulator#virtual-simulator-basics)
   - [Requirements](Simulator#requirements)
