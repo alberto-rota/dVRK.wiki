@@ -26,6 +26,9 @@
 - [STEP 8 - Start the Teleoperation](#step-8---start-the-teleoperation)
 
 
+Please refer to the [NEW CONFIGURATION](#new-configuration) section at the bottom of the page if you are using the new workstation 
+
+
 ## STEP 1 - Power on the robot
 On the back of the Controller Cart, turn on the main power switch [1] and the endoscope power switch [2], as indicated in the figure
 
@@ -144,7 +147,7 @@ On the control panel press, in order:
 1. ``Power On`` [1] --> Then wait for the all the red labels on the console to turn green 
 2. ``Home`` [2] --> The robot will move to the home position. The MTMs will move to their home position and orientation (pointing away from you)
 3. ``Start`` [3] --> The robot will move to the teleoperation position. The MTMs will move to the position and orientation that matches the one of the PSM tooltips (usually pointing downwards at an angle)
-  
+
 ![dvrk control panel](images/console_ready.png)
     
 With the grippers in the **READY** position, you are ready to teleoperate.
@@ -154,3 +157,31 @@ Checking the orientation of the MTM grippers is how you make sure that the conso
 ![hogrippersme](images/grippers.jpg)
 
 In some cases, the MTMs will be rigid until you perform a "Pinching" action. An error message on the control panel will notify you in that case.
+
+## NEW CONFIGURATION
+
+1. Open a terminal and run:
+
+   ```bash
+   roscore
+   cd catkin_ws/
+   source devel/setup.bash
+   qlacommand -c close-relays  # Unplug and plug the FireWire if not working
+   ```
+
+2. Navigate to the folder with POLIMI-dvrk-specific files:
+
+   ```bash
+   cd src/cisst-saw/sawIntuitiveResearchKit/share/polimi-daVinci
+   rosrun dvrk_robot dvrk_console_json -j [controller_name].json
+   # Example: console-SUJ-ECM-MTMR-PSM1-MTML-PSM2-Teleop_oldPC.json
+   ```
+
+3. Open another terminal:
+
+   ```bash
+   cd /home/nearlabdvrk/catkin_ws/src/cisst-saw/sawIntuitiveResearchKit/share/polimi-daVinci
+   bash joints_test_for_newsoft.sh  # Check the SUJ joints to confirm the values
+   ```
+
+4. Go back to the dvrk interface, select the tool type, power on the robot, and proceed similarly to the old configuration. Follow the same steps for homing the robot and tele-operation.
